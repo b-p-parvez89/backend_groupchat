@@ -3,7 +3,7 @@ const admin = require("firebase-admin");
 const bodyParser = require("body-parser");
 const cors = require("cors");
 
-const serviceAccount = require("./flutter-global-chat-app-965f3-0b1377c8599f.json");
+const serviceAccount = require("./serviceAccount.json");
 
 admin.initializeApp({
   credential: admin.credential.cert(serviceAccount),
